@@ -1,0 +1,2 @@
+# All the basic configuration for the service like database, redis, number of workers, etc,
+# will be configured here in a single place.
